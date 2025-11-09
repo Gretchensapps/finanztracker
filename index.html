@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Finanz-Tracker (handy)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <button id="prevMonth" aria-label="vorheriger Monat">←</button>
+    <h1 id="monthLabel">Monat</h1>
+    <div class="header-right">
+      <button id="nextMonth" aria-label="nächster Monat">→</button>
+      <button id="legendBtn" title="Legende">◆</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="calendar"></div>
+    <div id="monthSummary" class="summary"></div>
+  </main>
+
+  <aside id="legend" class="hidden">
+    <h3>Zielwerte (pro 10 Tage / pro Monat)</h3>
+    <div id="targets"></div>
+    <button id="saveTargets">Speichern</button>
+    <button id="closeLegend">Schließen</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
